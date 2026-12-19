@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="incident_photos_cache"
+        path="photos/" />
+    <files-path
+        name="incident_photos_files"
+        path="photos/" />
+    <cache-path
+        name="incident_video_captures"
+        path="video_captures/" />
+    <files-path
+        name="incident_videos"
+        path="videos/" />
+</paths>
